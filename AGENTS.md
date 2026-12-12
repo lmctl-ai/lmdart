@@ -2,6 +2,15 @@
 
 lmdart: small Dart-to-JavaScript browser runtime and demo book (direct DOM, SVG, Canvas 2D, WebGL; no Flutter or UI frameworks).
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lmdart
+publishes_to: url:www.lmctl.com/tools/lmdart/ # Generated demo book, published via lmctl-ai/lmctl
+dependents: lmctlhq/cloudop
+# lmctl-ai/lmctl declares docs_for lmctl-ai/lmdart.
+```
+
 ## Start here
 
 - Read `durable-memory/index.md` first (architecture and publishing notes).
